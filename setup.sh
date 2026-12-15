@@ -66,7 +66,7 @@ if ! "$VPY" -c "import llama_cpp" >/dev/null 2>&1; then
     if [ "$OK" = "0" ]; then
         echo "       Trying the prebuilt CPU wheel (llama.cpp CPU index)..."
         if "$VPY" -m pip install --disable-pip-version-check --quiet --only-binary :all: \
-            llama-cpp-python --extra-index-url https://abetlen.github.io/llama-cpp-python/whl/cpu \
+            llama-cpp-python==0.3.36 --extra-index-url https://abetlen.github.io/llama-cpp-python/whl/cpu \
             && "$VPY" -c "import llama_cpp" >/dev/null 2>&1; then
             OK=1
         else
