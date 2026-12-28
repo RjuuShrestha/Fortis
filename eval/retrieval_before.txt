@@ -1,0 +1,120 @@
+QUESTION: Where did Server-Side Request Forgery (SSRF) go in the 2025 list?
+        model_name_or_path=model_name_or_path,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        default_prompt_name=default_prompt_name,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+           ~~~~~~~~~~~^^^^^^^^^
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+           ~~~~^
+        device,
+        ^^^^^^^
+        dtype if t.is_floating_point() or t.is_complex() else None,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        non_blocking,
+        ^^^^^^^^^^^^^
+hits sent to the model: 4
+1. CWE_TOP25 CWE-918 (CWE Top 25 Most Dangerous Software Weaknesses 2023)
+     CWE-918: Server-Side Request Forgery (SSRF). The product sends a crafted request to a destination address obtained from user-controlled data, allowing attackers to scan or attack internal networks and
+2. OWASP_TOP10 A01:2025 (OWASP Top 10:2025)
+     Enforcement of authorization policy fails, letting users act outside their intended permissions. Can expose, modify, or destroy data, or let a user perform an action outside their limits. As of the 20
+3. CWE_TOP25 CWE-352 (CWE Top 25 Most Dangerous Software Weaknesses 2023)
+     CWE-352: Cross-Site Request Forgery (CSRF). The product does not adequately verify that a request is intentionally provided by the legitimate user, allowing state-changing requests with the victim's s
+4. OWASP_TOP10 A02:2025 (OWASP Top 10:2025)
+     A system, application, or cloud service is set up incorrectly from a security standpoint -- default accounts left enabled, unnecessary services running, missing security headers, or overly permissive 
+
+QUESTION: What rank is Security Misconfiguration in 2025 and how did it change from 2021?
+        model_name_or_path=model_name_or_path,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        default_prompt_name=default_prompt_name,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+           ~~~~~~~~~~~^^^^^^^^^
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+           ~~~~^
+        device,
+        ^^^^^^^
+        dtype if t.is_floating_point() or t.is_complex() else None,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        non_blocking,
+        ^^^^^^^^^^^^^
+hits sent to the model: 4
+1. OWASP_TOP10 A02:2025 (OWASP Top 10:2025)
+     A system, application, or cloud service is set up incorrectly from a security standpoint -- default accounts left enabled, unnecessary services running, missing security headers, or overly permissive 
+2. NIST_800-53 CM-3 (NIST SP 800-53 Rev.5)
+     Control and track changes to the system components (configuration change control), determining the types of changes, reviewing change requests, determining the impact of proposed changes on security a
+3. ISO_27001 A.5.29 (ISO/IEC 27001:2022 Annex A)
+     The organization plans how to maintain information security at an appropriate level during disruption.
+4. OWASP_TOP10 A05:2025 (OWASP Top 10:2025)
+     Untrusted input is inserted into a command, query, or interpreter (SQL, OS shell, LDAP, etc.) and executed as though it were trusted code or a trusted query. Includes cross-site scripting as a subtype
+
+QUESTION: What is the full name of category A09 in 2025?
+        model_name_or_path=model_name_or_path,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        default_prompt_name=default_prompt_name,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+           ~~~~~~~~~~~^^^^^^^^^
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+           ~~~~^
+        device,
+        ^^^^^^^
+        dtype if t.is_floating_point() or t.is_complex() else None,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        non_blocking,
+        ^^^^^^^^^^^^^
+hits sent to the model: 4
+1. OWASP_TOP10 A03:2025 (OWASP Top 10:2025)
+     New in 2025. Breakdowns or compromises in the process of building, distributing, or updating software, most often introduced through vulnerable or maliciously tampered third-party code, build tools, o
+2. CIS_BENCHMARKS 2.1 (CIS Controls v8.1)
+     Establish and maintain a detailed inventory of all licensed software installed on enterprise assets, including softbots. The inventory must capture, for each softbot: the publisher, the software name,
+3. OWASP_TOP10 A10:2025 (OWASP Top 10:2025)
+     New in 2025. Systems fail to properly prevent, detect, or respond to unusual or unpredictable conditions -- errors, timeouts, resource exhaustion -- leading to crashes, fail-open logic that bypasses a
+4. ISO_27001 A.5.13 (ISO/IEC 27001:2022 Annex A)
+     A set of procedures is developed and implemented for information labelling in line with the organization's classification scheme.
+
+QUESTION: What rank is Injection in OWASP Top 10:2025?
+        model_name_or_path=model_name_or_path,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        default_prompt_name=default_prompt_name,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+           ~~~~~~~~~~~^^^^^^^^^
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+           ~~~~^
+        device,
+        ^^^^^^^
+        dtype if t.is_floating_point() or t.is_complex() else None,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        non_blocking,
+        ^^^^^^^^^^^^^
+hits sent to the model: 4
+1. CWE_TOP25 CWE-78 (CWE Top 25 Most Dangerous Software Weaknesses 2023)
+     CWE-78: Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection'). User input is not neutralized before use in an OS command, allowing execution of arbitrary commands 
+2. CWE_TOP25 CWE-77 (CWE Top 25 Most Dangerous Software Weaknesses 2023)
+     CWE-77: Improper Neutralization of Special Elements used in a Command ('Command Injection'). Product constructs commands using unsanitized, externally-influenced input, executing arbitrary commands. D
+3. CWE_TOP25 CWE-89 (CWE Top 25 Most Dangerous Software Weaknesses 2023)
+     CWE-89: Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection'). User input is not neutralized before use in dynamically constructed SQL queries, allowing attackers to alt
+4. CWE_TOP25 CWE-94 (CWE Top 25 Most Dangerous Software Weaknesses 2023)
+     CWE-94: Improper Control of Generation of Code ('Code Injection'). The product generates custom or dynamic source code from unsanitized user input that is then executed, enabling remote code execution
+
+QUESTION: Which category covers weak passwords, missing multi-factor authentication and session management flaws?
+        model_name_or_path=model_name_or_path,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        default_prompt_name=default_prompt_name,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+           ~~~~~~~~~~~^^^^^^^^^
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+           ~~~~^
+        device,
+        ^^^^^^^
+        dtype if t.is_floating_point() or t.is_complex() else None,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        non_blocking,
+        ^^^^^^^^^^^^^
+hits sent to the model: 4
+1. OWASP_TOP10 A07:2025 (OWASP Top 10:2025)
+     Weaknesses in verifying user identity -- weak or reused passwords, missing multi-factor authentication, session-management flaws, or poor credential-recovery flows -- let an attacker impersonate a leg
+2. MITRE_ATTACK TA0006 (ATT&CK v15.1)
+     The adversary is trying to steal account names and passwords. Credential access techniques include OS credential dumping, brute force, and adversary-in-the-middle.
+3. CWE_TOP25 CWE-306 (CWE Top 25 Most Dangerous Software Weaknesses 2023)
+     CWE-306: Missing Authentication for Critical Function. The product does not perform any authentication for functionality that requires a provable user identity or consumes significant resources.
+4. CWE_TOP25 CWE-798 (CWE Top 25 Most Dangerous Software Weaknesses 2023)
+     CWE-798: Use of Hard-coded Credentials. The product contains hard-coded credentials (e.g., in source code, config) used for authentication, which can never be revoked and are easily discovered.
+
