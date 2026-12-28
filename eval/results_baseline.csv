@@ -1,0 +1,11 @@
+id,date,model,engine,first_word_sec,finish_sec,score,marked_by,notes
+Q01,2026-12-28,"Qwen3.5 2B","llama-cpp-python 0.3.36 CPU",98,151,0,"Claude, then re-marked by student","Said no category is ranked 1. Listed A01 as Broken Authentication; Broken Access Control at #7. Named non-existent categories."
+Q02,2026-12-28,"Qwen3.5 2B","llama-cpp-python 0.3.36 CPU",57,68,1,"Claude, then re-marked by student","Named A02 and A03. A03 correct, A02 not new, A10 missing."
+Q03,2026-12-28,"Qwen3.5 2B","llama-cpp-python 0.3.36 CPU",9,66,0,"Claude, then re-marked by student","Said SSRF merged into A02. Reference file says A01. Contradicts its own corpus."
+Q04,,,,,,,,
+Q05,,,,,,,,
+Q06,,,,,,,,
+Q07,,,,,,,,
+Q08,,,,,,,,
+Q09,,,,,,,,
+Q10,,,,,,,,
