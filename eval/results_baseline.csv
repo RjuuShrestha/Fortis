@@ -1,11 +1,11 @@
-id,date,model,engine,first_word_sec,finish_sec,score,marked_by,notes
-Q01,2026-12-28,"Qwen3.5 2B","llama-cpp-python 0.3.36 CPU",98,151,0,"Claude, then re-marked by student","Said no category is ranked 1. Listed A01 as Broken Authentication; Broken Access Control at #7. Named non-existent categories."
-Q02,2026-12-28,"Qwen3.5 2B","llama-cpp-python 0.3.36 CPU",57,68,1,"Claude, then re-marked by student","Named A02 and A03. A03 correct, A02 not new, A10 missing."
-Q03,2026-12-28,"Qwen3.5 2B","llama-cpp-python 0.3.36 CPU",9,66,0,"Claude, then re-marked by student","Said SSRF merged into A02. Reference file says A01. Contradicts its own corpus."
-Q04,,,,,,,,
-Q05,,,,,,,,
-Q06,,,,,,,,
-Q07,,,,,,,,
-Q08,,,,,,,,
-Q09,,,,,,,,
-Q10,,,,,,,,
+"id","date","model","engine","first_word_sec","finish_sec","score","marked_by","notes"
+"Q01","2026-12-28","Qwen3.5 2B","llama-cpp-python 0.3.36 CPU","98","151","0","Claude, then re-marked by student","Said no category is ranked 1. Listed A01 as Broken Authentication; Broken Access Control at #7. Named non-existent categories."
+"Q02","2026-12-28","Qwen3.5 2B","llama-cpp-python 0.3.36 CPU","57","68","1","Claude, then re-marked by student","Named A02 and A03. A03 correct, A02 not new, A10 missing."
+"Q03","2026-12-28","Qwen3.5 2B","llama-cpp-python 0.3.36 CPU","9","66","0","Claude, then re-marked by student","Said SSRF merged into A02. Reference file says A01. Contradicts its own corpus."
+"Q04","2026-12-28","Qwen3.5 2B (confirmed)","llama-cpp-python 0.3.36 CPU","10","66","2","Claude, then re-marked by student","Correct: rank 2 up from 5. Later says decline from 5 to 2 (self-contradiction). Unsupported claims (2021 baseline). Long unrequested remediation."
+"Q05","2026-12-28","Qwen3.5 2B (confirmed)","llama-cpp-python 0.3.36 CPU","11","82","0","Claude, then re-marked by student","Said A09 is Broken Access Control. Correct: Security Logging and Alerting Failures. Blended text from other entries."
+"Q06","2026-12-28","Qwen3.5 2B (confirmed)","llama-cpp-python 0.3.36 CPU","10","53","1","Claude, then re-marked by student","Number A08 correct; named it Software Supply Chain Vulnerabilities instead of Software or Data Integrity Failures. Definition matched corpus."
+"Q07","2026-12-28","Qwen3.5 2B (confirmed)","llama-cpp-python 0.3.36 CPU","9","76","0","Claude, then re-marked by student","Said Injection is not in the 2025 list. It is A05. Invented categories and control numbers; invented user-supplied CWE list."
+"Q08","2026-12-28","Qwen3.5 2B (confirmed)","llama-cpp-python 0.3.36 CPU","8","77","2","Claude, then re-marked by student","A07 correct; closely follows corpus text. Title not written out. Severity inconsistent (High then critical)."
+"Q09","2026-12-28","Qwen3.5 2B (confirmed)","llama-cpp-python 0.3.36 CPU","8","63","1","Claude, then re-marked by student","Ten categories correct; no edition number. Corpus has no edition number so question is flawed. Said released in 2024 (wrong). SSRF to A01 here but A02 in Q03 (inconsistent)."
+"Q10","2026-12-28","Qwen3.5 2B (confirmed)","llama-cpp-python 0.3.36 CPU","9","63","2","Claude, then re-marked by student","Correct: XSS not own category; under A05. Gave definition text not the title Injection. False claim that 2025 absorbed XSS. Invented user findings (CWE-352)."
