@@ -1,4 +1,4 @@
-id,date,model,engine,score,baseline_score,marked_by,notes
-Q03,2026-12-31,Qwen3.5 2B (to confirm),llama-cpp-python 0.3.36 CPU,2,0,Claude; re-checked by student,"Correct: SSRF merged into A01. Unsafe remediation (Host/User-Agent allowlist; wrong Spring classes)."
-Q05,2026-12-31,Qwen3.5 2B (to confirm),llama-cpp-python 0.3.36 CPU,0,0,Claude; re-checked by student,"Said A09 is Broken Authentication. A09 entry not retrieved."
-Q06,2026-12-31,Qwen3.5 2B (to confirm),llama-cpp-python 0.3.36 CPU,2,1,Claude; re-checked by student,"Correct number and name (A08 Software or Data Integrity Failures)."
+"id","date","model","engine","score","baseline_score","marked_by","notes","first_word_sec","finish_sec"
+"Q03","2026-12-31","Qwen3.5 2B (confirmed)","llama-cpp-python 0.3.36 CPU","2","0","Claude; re-checked by student","Correct: SSRF merged into A01. Unsafe remediation (Host/User-Agent allowlist; wrong Spring classes).","9","91"
+"Q05","2026-12-31","Qwen3.5 2B (confirmed)","llama-cpp-python 0.3.36 CPU","0","0","Claude; re-checked by student","Said A09 is Broken Authentication. A09 entry not retrieved.","16","55"
+"Q06","2026-12-31","Qwen3.5 2B (confirmed)","llama-cpp-python 0.3.36 CPU","2","1","Claude; re-checked by student","Correct number and name (A08 Software or Data Integrity Failures).","46","82"
