@@ -72,7 +72,7 @@ def seed_framework_chunks(framework: str, chunks: List[Dict[str, str]], force: b
         _frameworks.delete(ids=existing["ids"])
 
     ids = [f"{framework}::{c['id']}" for c in chunks]
-    texts = [c["text"] for c in chunks]
+    texts = [f"{c['id']} {c['title']}: {c['text']}" if c.get("title") else c["text"] for c in chunks]  # include id + title so the model sees category names
     metadatas = []
     for c in chunks:
         meta = {"framework": framework, "control_id": c["id"], "source_type": "built_in"}
